@@ -54,7 +54,7 @@
     "supabase": "^2.104.0"
   },
   "devDependencies": {
-    "@react-native-community/cli": "^20.2.0",
+    "@react-native-community/cli": "^21.1.2",
     "@testing-library/react-native": "^14.0.1",
     "@types/jest": "~29.5.0",
     "@types/react": "~19.2.14",
