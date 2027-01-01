@@ -1,0 +1,16 @@
+#!/bin/sh
+# Branch names must look like nkd-12-short-description.
+branch=$(git symbolic-ref --quiet --short HEAD) || branch=''
+
+case "$branch" in
+  '' | main | develop | dependabot/*) ;;
+  *)
+    if ! printf '%s\n' "$branch" | grep -Eq '^nkd-[0-9]+(-[a-z0-9]+)+$'; then
+      echo "Branch '$branch' must be named nkd-<number>-<description>, for example nkd-12-room-tests." >&2
+      echo "Rename it with: git branch -m nkd-<number>-<description>" >&2
+      exit 1
+    fi
+    ;;
+esac
+
+npm run lint && npm run typecheck
