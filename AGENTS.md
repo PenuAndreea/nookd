@@ -100,3 +100,7 @@ link in step with `expo` in package.json.
 
 - `develop` is the integration branch. Create every new branch from an up-to-date
   `develop`, and open pull requests against `develop`.
+- Name branches `nkd-<number>-<description>`, for example `nkd-12-room-tests`.
+  Numbers go up by one for each new branch.
+- The pre-commit hook in `.githooks/` checks the branch name, then runs lint and
+  typecheck. `npm install` switches it on.
