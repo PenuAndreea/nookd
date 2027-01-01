@@ -4,6 +4,7 @@ One short line per commit, newest first.
 
 ## Unreleased
 
+- docs: branch from develop and open pull requests against it
 - ci: run lint, type check and tests on every pull request
 - fix: type check passes on a fresh clone (database types committed, CSS imports declared)
 - fix: resolve the lint error in the web color scheme hook and the i18next import warning

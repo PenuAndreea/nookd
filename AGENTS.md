@@ -95,3 +95,8 @@ link in step with `expo` in package.json.
   about. Reproduce the broken behaviour first, then confirm the fix on screen.
 - No commented-out code, debug colors, or leftover `console.log` in the diff.
 - Don't add a dependency without asking first.
+
+## Branches
+
+- `develop` is the integration branch. Create every new branch from an up-to-date
+  `develop`, and open pull requests against `develop`.
