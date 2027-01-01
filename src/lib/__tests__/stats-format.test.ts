@@ -1,3 +1,4 @@
+import type { TFunction } from 'i18next';
 import i18n from '@/i18n';
 import {
     formatMinutes,
@@ -9,7 +10,7 @@ import {
 
 // The real i18n instance, so a stale key fails here the way a reader would
 // notice it.
-const t = i18n.t.bind(i18n) as (key: string, options?: Record<string, unknown>) => string;
+const t = i18n.t.bind(i18n) as TFunction;
 
 describe('formatMinutes', () => {
     it('shows minutes under an hour', () => {

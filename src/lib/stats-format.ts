@@ -1,6 +1,7 @@
+import type { TFunction } from 'i18next';
 import { daysBetween, splitDuration } from '@/lib/date';
 
-type Translate = (key: string, options?: Record<string, unknown>) => string;
+type Translate = TFunction;
 
 /**
  * A minute count as display text: "45m", "2h", "1h 20m".
