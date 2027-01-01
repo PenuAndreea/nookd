@@ -8,7 +8,6 @@ import en from './locales/en';
 i18next
     .use(initReactI18next)
     .init({
-        compatibilityJSON: 'v4',
         resources: {
             en: { translation: en },
         },
