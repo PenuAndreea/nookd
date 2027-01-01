@@ -4,6 +4,7 @@ One short line per commit, newest first.
 
 ## Unreleased
 
+- chore: Dependabot runs on Fridays
 - chore: weekly Dependabot updates for npm packages and GitHub Actions
 - docs: branch from develop and open pull requests against it
 - ci: run lint, type check and tests on every pull request
