@@ -4,6 +4,7 @@ One short line per commit, newest first.
 
 ## Unreleased
 
+- chore: pre-commit hook for branch names, lint and type check
 - chore: Dependabot runs on Fridays
 - chore: weekly Dependabot updates for npm packages and GitHub Actions
 - docs: branch from develop and open pull requests against it
