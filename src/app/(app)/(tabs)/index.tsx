@@ -1,3 +1,4 @@
+import type { TFunction } from 'i18next';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { Image, Pressable, StyleSheet, View } from 'react-native';
@@ -27,7 +28,7 @@ function greetingFor(hour: number, t: (key: string) => string) {
 const DISPLAY_NAME = 'Mira';
 
 // "…, 40 minutes in." — only once there is enough elapsed to be worth saying.
-function timeInRoom(joinedAt: string | null | undefined, t: (key: string, options?: Record<string, unknown>) => string) {
+function timeInRoom(joinedAt: string | null | undefined, t: TFunction) {
   if (!joinedAt) return null;
   const joinedAtMs = parsePgTimestamp(joinedAt);
   if (joinedAtMs === null) return null;

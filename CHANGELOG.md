@@ -4,6 +4,7 @@ One short line per commit, newest first.
 
 ## Unreleased
 
+- chore: upgrade i18next to 27 and react-i18next to 18
 - chore: pre-commit hook for branch names, lint and type check
 - chore: Dependabot runs on Fridays
 - chore: weekly Dependabot updates for npm packages and GitHub Actions
